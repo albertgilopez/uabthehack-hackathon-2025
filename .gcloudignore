@@ -1,0 +1,53 @@
+# .gcloudignore for Vue.js project
+# This file specifies files that will NOT be uploaded to Google Cloud
+
+# Node modules
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Development files
+.git/
+.gitignore
+.eslintrc*
+.prettierrc*
+.editorconfig
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Test files
+coverage/
+.nyc_output
+__tests__/
+__mocks__/
+*.test.js
+*.spec.js
+
+# Documentation
+*.md
+docs/
+LICENSE
+
+# Build output (will be built in Docker)
+dist/
+
+# Environment files
+.env*
+
+# Deployment scripts (not needed in container)
+deploy*.sh
+Dockerfile.dev
+
+# Other unnecessary files
+*.log
+*.pid
+*.seed
+*.pid.lock

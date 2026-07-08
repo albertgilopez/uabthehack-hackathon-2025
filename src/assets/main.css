@@ -1,0 +1,59 @@
+@import url('https://fonts.googleapis.com/css2?family=Monoton&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Goldman:wght@400;700&display=swap');
+@import 'tailwindcss';
+
+:root {
+  /* Pirates Theme - Matching the theme colors */
+  --color-explorer: rgb(68, 255, 194);  /* Mint green - Young pirates */
+  --color-mentor: rgb(0, 119, 187);  /* Ocean blue - Experienced captains */
+  --color-volunteer: rgb(216, 156, 71);  /* Gold/Brown - Crew */
+  --color-partner: rgb(255, 193, 7);  /* Gold - Treasure partners */
+  --color-sponsor: rgb(0, 89, 140);  /* Deep blue - Royal sponsors */
+}
+
+@theme {
+  /* Pirates Theme - Light Background with Sea Colors */
+  --color-main-background: rgb(255, 255, 255);  /* White background like Next.js version */
+  --color-sponsor-partner-background: rgb(245, 247, 250);  /* Light gray for sections */
+  --color-foreground: #1a1a1a;  /* Dark text on light background */
+  --color-header-background: rgba(255, 255, 255, 0.95);  /* White semi-transparent header */
+  --color-menu: rgba(255, 255, 255, 0.98);  /* White menu */
+  --color-menu-border: rgba(0, 119, 187, 0.2);  /* UAB blue border */
+  --font-Monoton:
+    'Monoton', apple-system, system-ui, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu,
+    Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  --font-Goldman:
+    'Goldman', apple-system, system-ui, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu,
+    Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  
+  /* Pirates Theme Colors - Based on Next.js version */
+  --color-primary: rgb(0, 119, 187);  /* UAB Blue - Ocean */
+  --color-secondary: rgb(245, 245, 245);  /* Light gray */
+  --color-neon-border: rgb(68, 255, 194);  /* Mint green - Treasure */
+  
+  /* Role colors - Softer pirates theme */
+  --color-explorer: rgb(68, 255, 194);  /* Mint green - Young pirates */
+  --color-mentor: rgb(0, 119, 187);  /* Ocean blue - Experienced captains */
+  --color-volunteer: rgb(216, 156, 71);  /* Gold/Brown - Crew */
+  --color-partner: rgb(255, 193, 7);  /* Gold - Treasure partners */
+  --color-sponsors: rgb(0, 89, 140);  /* Deep blue - Royal sponsors */
+  
+  --color-company-box: rgb(255, 255, 255);
+  --color-faq-background: rgba(255, 255, 255, 0.95);
+  --color-foreground-dark: #000;
+  --color-faq-muted: oklch(96.7% 0.003 264.542);
+  --color-semantic-error: oklch(70.4% 0.191 22.216);
+  --color-semantic-warning: oklch(85.2% 0.199 91.936);
+  --color-semantic-success: oklch(79.2% 0.209 151.711);
+  --color-instagram: oklch(65.6% 0.241 354.308); 
+  --color-discord: oklch(67.3% 0.182 276.935);
+}
+
+@layer {
+  body {
+    @apply bg-main-background;
+    font-family:
+      -apple-system, system-ui, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell,
+      'Open Sans', 'Helvetica Neue', sans-serif;
+  }
+}

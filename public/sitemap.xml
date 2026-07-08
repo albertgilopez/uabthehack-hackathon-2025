@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml"
+        xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
+        http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
+  
+  <!-- Homepage -->
+  <url>
+    <loc>https://uabthehack.cat/</loc>
+    <lastmod>2025-09-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://uabthehack.cat/ca/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://uabthehack.cat/es/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://uabthehack.cat/en/"/>
+  </url>
+  
+  <!-- History Page -->
+  <url>
+    <loc>https://uabthehack.cat/history</loc>
+    <lastmod>2025-09-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://uabthehack.cat/ca/history"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://uabthehack.cat/es/history"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://uabthehack.cat/en/history"/>
+  </url>
+  
+  <!-- Gallery Page -->
+  <url>
+    <loc>https://uabthehack.cat/gallery</loc>
+    <lastmod>2025-09-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://uabthehack.cat/ca/gallery"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://uabthehack.cat/es/gallery"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://uabthehack.cat/en/gallery"/>
+  </url>
+  
+  <!-- Register Explorer -->
+  <url>
+    <loc>https://uabthehack.cat/register/explorer</loc>
+    <lastmod>2025-09-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://uabthehack.cat/ca/register/explorer"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://uabthehack.cat/es/register/explorer"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://uabthehack.cat/en/register/explorer"/>
+  </url>
+  
+  <!-- Register Mentor -->
+  <url>
+    <loc>https://uabthehack.cat/register/mentor</loc>
+    <lastmod>2025-09-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://uabthehack.cat/ca/register/mentor"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://uabthehack.cat/es/register/mentor"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://uabthehack.cat/en/register/mentor"/>
+  </url>
+  
+  <!-- Register Volunteer -->
+  <url>
+    <loc>https://uabthehack.cat/register/volunteer</loc>
+    <lastmod>2025-09-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://uabthehack.cat/ca/register/volunteer"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://uabthehack.cat/es/register/volunteer"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://uabthehack.cat/en/register/volunteer"/>
+  </url>
+  
+  <!-- Register Sponsor -->
+  <url>
+    <loc>https://uabthehack.cat/register/sponsor</loc>
+    <lastmod>2025-09-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://uabthehack.cat/ca/register/sponsor"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://uabthehack.cat/es/register/sponsor"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://uabthehack.cat/en/register/sponsor"/>
+  </url>
+  
+  <!-- Register Partner -->
+  <url>
+    <loc>https://uabthehack.cat/register/partner</loc>
+    <lastmod>2025-09-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://uabthehack.cat/ca/register/partner"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://uabthehack.cat/es/register/partner"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://uabthehack.cat/en/register/partner"/>
+  </url>
+</urlset>
